@@ -9,6 +9,9 @@ updates:
     # 测试用 paper-api（1.21.x）同理，升级需人工核对 MockBukkit 兼容性。
     ignore:
       - dependency-name: "io.papermc.paper:paper-api"
+      # 全局忽略所有依赖的 major 升级（2026-12-05 起生效）
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types:
@@ -20,3 +23,6 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
