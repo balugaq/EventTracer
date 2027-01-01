@@ -6,7 +6,7 @@ paper = "1.17.1-R0.1-SNAPSHOT"
 paperTest = "1.21.11-R0.1-SNAPSHOT"
 # 构建工具
 shadow = "9.6.1"
-runPaper = "3.1.0"
+runPaper = "3.2.0"
 # 命令框架 ACF（注解驱动，仅 aikar 仓库提供 SNAPSHOT）
 acf = "0.5.1-SNAPSHOT"
 # 注解
